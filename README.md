@@ -1,5 +1,5 @@
 # quiz_3Algorithms 
-Questions 210 and 200 on Leetcode:
+Questions 210 and 200 on Leetcode, submitted by Joseph L, Carlos D, Yohan N, and Shuvo C:
 
 For Question 200 we used DFS to achieve a time complexity of O(v+e)
 
